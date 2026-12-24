@@ -1,3 +1,3 @@
-# Kiểm tra TTS
+# TNA Voice
 
-Đã chuyển sang https://tts.wwwtnamedia.com/
+Đã chuyển sang https://voice.wwwtnamedia.com/
