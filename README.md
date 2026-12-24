@@ -1,3 +1,3 @@
 # Kiểm tra TTS
 
-Công cụ nội bộ TNA Media. Mở app: https://tnamedia.github.io/kiem-tra-tts/
+Đã chuyển sang https://tts.wwwtnamedia.com/
